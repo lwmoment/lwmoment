@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nikon USB Vendor ID: 0x04B0 -->
+    <usb-device vendor-id="1200" />
+    <!-- Nikon D3400 Product ID: 0x043D = 1085 -->
+    <usb-device vendor-id="1200" product-id="1085" />
+</resources>

@@ -1,0 +1,3 @@
+# Rename file ini ke "local.properties" jika build manual
+# Gitpod akan generate otomatis via .gitpod.yml
+sdk.dir=/home/gitpod/android-sdk

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="18dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/thumb_bg"
+    android:layout_marginBottom="10dp">
+
+    <TextView
+        android:id="@+id/filterName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Filter"
+        android:textSize="15sp"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif-medium"/>
+
+    <Switch
+        android:id="@+id/filterToggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:thumbTint="@color/purple_medium"
+        android:trackTint="@color/purple_pastel"/>
+
+</LinearLayout>

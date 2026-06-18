@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LW Moment</string>
+    <string name="btn_start">Mulai Sesi Foto</string>
+    <string name="btn_start_tablet">Pakai Kamera Tablet</string>
+    <string name="btn_manage">Kelola Filter &amp; Frame</string>
+    <string name="status_connected">Nikon D3400 Terhubung ✓</string>
+    <string name="status_disconnected">Hubungkan Nikon D3400 via USB</string>
+    <string name="next">Lanjut</string>
+    <string name="skip">Lewati</string>
+    <string name="retake">Foto Lagi</string>
+    <string name="share_wa">WhatsApp</string>
+    <string name="print">Print</string>
+    <string name="share">Bagikan</string>
+    <string name="choose_filter">Pilih Filter</string>
+    <string name="choose_frame">Pilih Frame</string>
+    <string name="no_frame">Tanpa Frame</string>
+    <string name="processing">Memproses foto…</string>
+    <string name="scan_qr">Scan QR untuk download</string>
+</resources>

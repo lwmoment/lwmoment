@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.USB_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="true" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="LW Moment"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LWMoment"
+        android:largeHeap="true">
+
+        <!-- MAIN PHOTO BOOTH ACTIVITY -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Auto-launch when DSLR connected via USB -->
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+                android:resource="@xml/device_filter" />
+        </activity>
+
+        <!-- PHOTO SESSION ACTIVITY -->
+        <activity
+            android:name=".ui.PhotoSessionActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- FILTER CHOOSER ACTIVITY -->
+        <activity
+            android:name=".ui.FilterActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- FRAME CHOOSER ACTIVITY -->
+        <activity
+            android:name=".ui.FrameActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- RESULT ACTIVITY -->
+        <activity
+            android:name=".ui.ResultActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- MANAGE FILTERS & FRAMES ACTIVITY -->
+        <activity
+            android:name=".manage.ManageActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- FILE PROVIDER untuk share foto -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.lwmoment.app.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

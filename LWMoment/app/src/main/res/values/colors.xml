@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LW Moment - Soft & Dreamy Light Theme -->
+    <color name="blue_pastel">#C8DEFF</color>
+    <color name="blue_bright">#6FA8F5</color>
+    <color name="blue_medium">#94C2F8</color>
+    <color name="purple_pastel">#E2D2FF</color>
+    <color name="purple_medium">#C39EF7</color>
+    <color name="purple_deep">#9670E8</color>
+
+    <color name="bg_light">#FAFBFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_soft">#F2F5FF</color>
+    <color name="text_primary">#363867</color>
+    <color name="text_secondary">#9A9DC9</color>
+    <color name="border">#E6DFFB</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="overlay">#66000000</color>
+
+    <color name="gradient_start">#94C2F8</color>
+    <color name="gradient_end">#C39EF7</color>
+
+    <color name="success">#7ED9A8</color>
+    <color name="error">#F5928E</color>
+
+    <color name="shadow_soft">#1A6F4FE0</color>
+
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="divider">#EEEAFC</color>
+</resources>
